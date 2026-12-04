@@ -37,7 +37,7 @@ svg.cow{position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);width:m
     <path d="M360 590 l4-22 l4 22z M392 592 l5-18 l3 18z M690 590 l4-20 l4 20z M720 592 l5-24 l3 24z M120 620 l5-26 l4 26z M880 610 l4-22 l5 22z"/>
   </g>
 </svg>
-<svg class="cow" viewBox="150 200 790 420" role="img" aria-label="A Holstein dairy cow">
+<svg class="cow" viewBox="0 200 940 420" role="img" aria-label="A Holstein dairy cow holding a Mexican flag in its mouth">
   <ellipse cx="520" cy="590" rx="250" ry="22" fill="#000" opacity=".18"/>
   <g stroke="#1b1b1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
     <!-- far legs -->
@@ -66,6 +66,21 @@ svg.cow{position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);width:m
     <path d="M226 238 Q190 226 176 244 Q198 258 230 252Z M288 236 Q318 220 334 236 Q312 254 286 250Z" fill="#1b1b1b"/>
     <path d="M190 242 Q200 246 222 246" stroke="#f2b8b5" stroke-width="4" fill="none"/>
     <circle cx="244" cy="278" r="5" fill="#fafafa" stroke="none"/><circle cx="245" cy="279" r="2.5" fill="#1b1b1b" stroke="none"/>
+    <!-- Mexican flag held in the mouth -->
+    <defs><clipPath id="flagc"><path d="M130 236 C110 226 82 248 40 236 L40 296 C82 308 110 286 130 296 Z"/></clipPath></defs>
+    <g transform="translate(-38 62)">
+      <g clip-path="url(#flagc)" stroke="none">
+        <rect x="40" y="220" width="31" height="100" fill="#ce1126"/>
+        <rect x="70" y="220" width="31" height="100" fill="#fff"/>
+        <rect x="100" y="220" width="31" height="100" fill="#006847"/>
+        <ellipse cx="85" cy="266" rx="7" ry="8" fill="#8b5a2b"/>
+        <path d="M77 272 Q85 282 93 272" fill="none" stroke="#3a7d32" stroke-width="2.5"/>
+      </g>
+      <path d="M130 236 C110 226 82 248 40 236 L40 296 C82 308 110 286 130 296 Z" fill="none" stroke-width="2"/>
+    </g>
+    <path d="M244 382 L92 292" stroke="#7a5230" stroke-width="5"/>
+    <circle cx="92" cy="292" r="4" fill="#d4a017" stroke-width="1.5"/>
+    <path d="M222 372 Q232 382 246 377" fill="none" stroke-width="3"/>
     <!-- ear tag -->
     <rect x="320" y="236" width="12" height="16" rx="2" fill="#f4c430" stroke-width="2"/>
   </g>
