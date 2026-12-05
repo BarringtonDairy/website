@@ -1,6 +1,6 @@
 # barringtondairyllc.com
 
-Public website for Barrington Dairy LLC — a single page (`index.html`) with the company name, a cow illustration, address and phone.
+Public website for Barrington Dairy LLC — a single page (`index.html`) showing the farm scene image (`farm-1280.jpg`, `farm-2560.jpg`, from Andre's Barrington_Dairy_Wallpaper_4K.png) with the company name, address and phone in the footer.
 
 - Hosted on GitHub Pages from the `main` branch, root folder.
 - `CNAME` holds the custom domain `barringtondairyllc.com`.

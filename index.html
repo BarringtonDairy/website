@@ -3,92 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Barrington Dairy</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<title>Barrington Dairy LLC</title>
+<meta name="description" content="Barrington Dairy LLC, a dairy farm at 500 Progressive Rd, Montezuma, Georgia.">
 <style>
-/* VOICE: quiet, proud, one image
-   IDEA: a farm-gate sign at dawn
-   PICTURE: one Holstein standing in a Georgia pasture
-   COLOUR and TYPE: sky blue, pasture green, Holstein black/white; Fraunces
-   LAYOUT: full-screen scene, name small at the top */
-:root{color-scheme:light dark;--sky1:light-dark(#9fd3f0,#0e1b2e);--sky2:light-dark(#e9f6fb,#24324a);--hill:light-dark(#7fb35a,#2c4a2a);--grass:light-dark(#5e9a3c,#1f3a1e);--ink:light-dark(#13231a,#eef3ea)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{background:linear-gradient(var(--sky1),var(--sky2) 62%);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow:hidden}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{background:linear-gradient(#7ec4f0 0%,#a9d8f3 45%,#5fb446 55%,#3f8f2a 100%);font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh}
+main{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+main img{display:block;width:100%;height:auto;max-height:calc(100vh - 48px);object-fit:contain}
+@media (min-aspect-ratio:16/9){main img{width:auto;height:calc(100vh - 48px)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{background:#3f8f2a;color:#f4f8ef;text-align:center;padding:14px 16px}
+footer b{font-weight:600}
+footer span{white-space:nowrap}
 </style>
 </head>
 <body>
-<style>
-h1{position:absolute;top:clamp(18px,4vh,40px);left:0;right:0;margin:0;text-align:center;font:600 clamp(28px,5vw,48px)/1.05 Fraunces,Georgia,serif;letter-spacing:.01em;z-index:2}
-svg.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-svg.cow{position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);width:min(94vw,900px,110vh);height:auto;z-index:1}
-.tail{transform-origin:742px 352px;animation:swish 4s ease-in-out infinite}
-@keyframes swish{0%,100%{transform:rotate(0)}50%{transform:rotate(7deg)}}
-</style>
-<h1>Barrington Dairy</h1>
-<svg class="scene" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <circle cx="820" cy="150" r="46" fill="light-dark(#fff3c4,#e8e4d0)" opacity=".9"/>
-  <path d="M0 430 Q250 360 520 410 T1000 390 V700 H0Z" fill="var(--hill)"/>
-  <path d="M0 500 Q300 450 600 495 T1000 480 V700 H0Z" fill="var(--grass)"/>
-  <g fill="light-dark(#4b8a2c,#18301a)">
-    <path d="M360 590 l4-22 l4 22z M392 592 l5-18 l3 18z M690 590 l4-20 l4 20z M720 592 l5-24 l3 24z M120 620 l5-26 l4 26z M880 610 l4-22 l5 22z"/>
-  </g>
-</svg>
-<svg class="cow" viewBox="0 200 940 420" role="img" aria-label="A Holstein dairy cow holding a Mexican flag in its mouth">
-  <ellipse cx="520" cy="590" rx="250" ry="22" fill="#000" opacity=".18"/>
-  <g stroke="#1b1b1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-    <!-- far legs -->
-    <path d="M360 430 L356 575 H382 L388 440Z M640 430 L650 575 H676 L672 440Z" fill="#e6e6e6"/>
-    <!-- tail -->
-    <g class="tail"><path d="M742 352 Q770 420 760 500" fill="none" stroke-width="5"/><path d="M752 492 q8 30 10 0 q6 26 8 -4" fill="#1b1b1b"/></g>
-    <path d="M360 318 Q300 300 270 268 L240 300 Q270 360 360 400Z" fill="#fafafa"/>
-    <!-- body -->
-    <path d="M330 340 Q330 300 380 296 L700 290 Q750 292 748 350 L744 440 Q740 470 700 470 L380 472 Q336 470 334 430Z" fill="#fafafa"/>
-    <!-- patches -->
-    <path d="M420 298 Q470 330 450 380 Q420 410 470 440 L520 470 L380 472 Q336 470 334 430 L333 380 Q380 360 400 300Z" fill="#1b1b1b"/>
-    <path d="M560 293 L650 291 Q680 330 640 360 Q600 380 580 345 Q560 320 560 293Z" fill="#1b1b1b"/>
-    <path d="M700 290 Q750 292 748 350 L746 400 Q710 410 700 370 Q690 330 700 290Z" fill="#1b1b1b"/>
-    <!-- udder -->
-    <path d="M600 468 Q605 510 640 512 Q676 510 678 468Z" fill="#f2b8b5"/>
-    <path d="M620 508 v12 M640 512 v12 M660 508 v12" stroke-width="4" stroke="#d98f8b"/>
-    <!-- near legs -->
-    <path d="M378 450 L372 585 H400 L408 460Z" fill="#fafafa"/>
-    <path d="M690 450 L700 585 H728 L724 455Z" fill="#fafafa"/>
-    <path d="M372 570 H400 V585 H372Z M700 570 H728 V585 H700Z" fill="#2b2b2b"/>
-    <!-- head -->
-    <path d="M232 230 Q262 214 290 238 Q300 280 282 330 Q262 370 224 366 Q196 360 196 330 Q198 280 232 230Z" fill="#1b1b1b"/>
-    <path d="M250 262 Q262 300 250 340 Q240 360 226 360 Q214 330 228 290Z" fill="#fafafa"/>
-    <path d="M196 332 Q194 376 230 378 Q262 378 260 340 Q232 326 196 332Z" fill="#f2c4bf"/>
-    <circle cx="214" cy="356" r="4" fill="#1b1b1b" stroke="none"/><circle cx="238" cy="358" r="4" fill="#1b1b1b" stroke="none"/>
-    <path d="M226 238 Q190 226 176 244 Q198 258 230 252Z M288 236 Q318 220 334 236 Q312 254 286 250Z" fill="#1b1b1b"/>
-    <path d="M190 242 Q200 246 222 246" stroke="#f2b8b5" stroke-width="4" fill="none"/>
-    <circle cx="244" cy="278" r="5" fill="#fafafa" stroke="none"/><circle cx="245" cy="279" r="2.5" fill="#1b1b1b" stroke="none"/>
-    <!-- Mexican flag held in the mouth -->
-    <defs><clipPath id="flagc"><path d="M130 236 C110 226 82 248 40 236 L40 296 C82 308 110 286 130 296 Z"/></clipPath></defs>
-    <g transform="translate(-38 62)">
-      <g clip-path="url(#flagc)" stroke="none">
-        <rect x="40" y="220" width="31" height="100" fill="#ce1126"/>
-        <rect x="70" y="220" width="31" height="100" fill="#fff"/>
-        <rect x="100" y="220" width="31" height="100" fill="#006847"/>
-        <ellipse cx="85" cy="266" rx="7" ry="8" fill="#8b5a2b"/>
-        <path d="M77 272 Q85 282 93 272" fill="none" stroke="#3a7d32" stroke-width="2.5"/>
-      </g>
-      <path d="M130 236 C110 226 82 248 40 236 L40 296 C82 308 110 286 130 296 Z" fill="none" stroke-width="2"/>
-    </g>
-    <path d="M244 382 L92 292" stroke="#7a5230" stroke-width="5"/>
-    <circle cx="92" cy="292" r="4" fill="#d4a017" stroke-width="1.5"/>
-    <path d="M222 372 Q232 382 246 377" fill="none" stroke-width="3"/>
-    <!-- ear tag -->
-    <rect x="320" y="236" width="12" height="16" rx="2" fill="#f4c430" stroke-width="2"/>
-  </g>
-</svg>
-<style>
-footer{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:10px 16px 14px;text-align:center;color:#f4f8ef;font-size:14px;line-height:1.4;text-shadow:0 1px 2px rgba(0,0,0,.35)}
-footer b{font-weight:600}
-</style>
-<footer><b>Barrington Dairy LLC</b> · 500 Progressive Rd, Montezuma, GA 31063 · <span style="white-space:nowrap">(478) 472-1832</span></footer>
+<main>
+  <h1 class="sr">Barrington Dairy LLC</h1>
+  <img src="farm-2560.jpg" srcset="farm-1280.jpg 1280w, farm-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Barrington Dairy LLC: cartoon farm scene with a Holstein cow in a sombrero, two cows relaxing in lawn chairs, a tractor and center-pivot irrigation on a hill, a milk tanker truck and an armadillo">
+</main>
+<footer><b>Barrington Dairy LLC</b> · 500 Progressive Rd, Montezuma, GA 31063 · <span>(478) 472-1832</span></footer>
 </body>
 </html>
